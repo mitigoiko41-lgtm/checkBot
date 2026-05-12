@@ -1,0 +1,2 @@
+# quizBot
+birinchi repositoryam
